@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'none';">
+  <meta name="description" content="Osvaldo Reyes — Ingeniero en Informática en Viña del Mar, Chile. Soluciones digitales, landing pages y orden de datos para pymes.">
+  <meta name="theme-color" content="#0F172A">
+  <title>Osvaldo.dev | Soluciones digitales y orden de datos para pymes</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header" id="inicio">
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a class="logo" href="#inicio" aria-label="Osvaldo.dev, ir al inicio">
+        Osvaldo<span class="logo-accent">.dev</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Abrir menú de navegación"
+      >
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li><a class="nav-link" href="#proceso">Proceso</a></li>
+          <li><a class="btn btn-primary btn-nav" href="#contacto">Contactar</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero Section -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Ingeniero en Informática · Viña del Mar, Chile</p>
+          <h1 id="hero-title" class="hero-title">
+            Soluciones digitales y orden de datos para hacer crecer tu negocio
+          </h1>
+          <p class="hero-subtitle">
+            Ayudo a pymes a tener presencia web rápida, profesional y a transformar planillas desordenadas en información clara para tomar mejores decisiones.
+          </p>
+          <div class="hero-actions">
+            <a
+              class="btn btn-primary"
+              href="https://wa.me/56961752102?text=Hola%20Osvaldo%2C%20me%20interesa%20conversar%20sobre%20un%20proyecto%20para%20mi%20pyme."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              Hablemos por WhatsApp
+            </a>
+            <a class="btn btn-secondary" href="#servicios">
+              Ver servicios
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="Resumen de enfoque">
+          <div class="panel-header">
+            <span class="panel-dot" aria-hidden="true"></span>
+            <span class="panel-dot" aria-hidden="true"></span>
+            <span class="panel-dot" aria-hidden="true"></span>
+            <span class="panel-label">Enfoque Pyme</span>
+          </div>
+          <ul class="panel-metrics">
+            <li class="metric-item">
+              <span class="metric-value">100%</span>
+              <span class="metric-desc">Adaptado a celulares y carga rápida</span>
+            </li>
+            <li class="metric-item">
+              <span class="metric-value">Directo</span>
+              <span class="metric-desc">Sin tecnicismos innecesarios ni costos ocultos</span>
+            </li>
+            <li class="metric-item">
+              <span class="metric-value">Seguro</span>
+              <span class="metric-desc">Buenas prácticas de código y protección de datos</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Servicios Section -->
+    <section class="section" id="servicios" aria-labelledby="servicios-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Servicios</p>
+          <h2 id="servicios-title" class="section-title">¿En qué puedo ayudar a tu pyme?</h2>
+          <p class="section-subtitle">
+            Soluciones concretas pensadas para ahorrar tiempo, ordenar tu operación y captar más clientes.
+          </p>
+        </header>
+
+        <div class="cards-grid cards-grid-2">
+          <article class="card service-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Landing Pages &amp; Sitios Web</h3>
+            <p class="card-text">
+              Sitios modernos, rápidos y adaptados al celular para que tus clientes te encuentren fácil y te escriban con un botón directo a WhatsApp.
+            </p>
+            <ul class="feature-list">
+              <li>Diseño mobile-first pensado para tus clientes</li>
+              <li>Botón directo a WhatsApp y llamados a la acción claros</li>
+              <li>Optimización de velocidad y seguridad básica</li>
+            </ul>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"/>
+                <line x1="12" y1="20" x2="12" y2="4"/>
+                <line x1="6" y1="20" x2="6" y2="14"/>
+              </svg>
+            </div>
+            <h3 class="card-title">Orden de Datos &amp; Automatización</h3>
+            <p class="card-text">
+              Transformación de planillas Excel desordenadas en dashboards claros, limpios y reportes automáticos para controlar ventas, stock o gastos.
+            </p>
+            <ul class="feature-list">
+              <li>Limpieza y unificación de planillas dispersas</li>
+              <li>Tableros visuales fáciles de leer cada día</li>
+              <li>Automatización de reportes repetitivos</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos Section -->
+    <section class="section section-alt" id="proyectos" aria-labelledby="proyectos-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Proyectos</p>
+          <h2 id="proyectos-title" class="section-title">Casos de ejemplo</h2>
+          <p class="section-subtitle">
+            Demos y prototipos diseñados para resolver problemas reales de negocios locales.
+          </p>
+        </header>
+
+        <div class="cards-grid cards-grid-3">
+          <article class="card project-card">
+            <div class="project-meta">
+              <span class="tag">Datos &amp; Stock</span>
+              <span class="project-status">Demo</span>
+            </div>
+            <h3 class="card-title">Sistema Predictivo de Inventario</h3>
+            <p class="card-text">
+              Panel de control para pymes comerciales que alerta quiebres de stock y estima reposiciones a partir del historial de ventas.
+            </p>
+            <div class="project-footer">
+              <span class="tech-note">Dashboard · Alertas · Excel/CSV</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-meta">
+              <span class="tag">Sitio Web</span>
+              <span class="project-status">Demo</span>
+            </div>
+            <h3 class="card-title">Web E-commerce Artesanías</h3>
+            <p class="card-text">
+              Catálogo autoadministrable ligero, optimizado para teléfonos, con carrito simple y cierre de pedido asistido por WhatsApp.
+            </p>
+            <div class="project-footer">
+              <span class="tech-note">Catálogo · Mobile-first · WhatsApp</span>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-meta">
+              <span class="tag">Aplicación</span>
+              <span class="project-status">Demo</span>
+            </div>
+            <h3 class="card-title">App Móvil Informativa</h3>
+            <p class="card-text">
+              Interfaz rápida tipo web app para consultar horarios, sucursales, servicios y canales de atención desde cualquier dispositivo.
+            </p>
+            <div class="project-footer">
+              <span class="tech-note">Interfaz limpia · Carga rápida</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proceso Section -->
+    <section class="section" id="proceso" aria-labelledby="proceso-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">Cómo trabajo</p>
+          <h2 id="proceso-title" class="section-title">Un proceso simple, en 3 pasos</h2>
+          <p class="section-subtitle">
+            Sin vueltas largas: avanzamos con claridad desde el primer mensaje hasta la entrega.
+          </p>
+        </header>
+
+        <ol class="steps-grid">
+          <li class="card step-card">
+            <span class="step-number" aria-hidden="true">01</span>
+            <h3 class="card-title">Conversamos tu necesidad</h3>
+            <p class="card-text">
+              Me cuentas qué problema quieres resolver en tu negocio, qué herramientas usas hoy y qué resultado esperas lograr.
+            </p>
+          </li>
+
+          <li class="card step-card">
+            <span class="step-number" aria-hidden="true">02</span>
+            <h3 class="card-title">Propuesta y desarrollo</h3>
+            <p class="card-text">
+              Definimos alcance, plazos y valor fijo. Construyo la solución paso a paso con avances visibles para que valides cada detalle.
+            </p>
+          </li>
+
+          <li class="card step-card">
+            <span class="step-number" aria-hidden="true">03</span>
+            <h3 class="card-title">Entrega lista para usar</h3>
+            <p class="card-text">
+              Publicamos tu sitio o tablero funcionando, te explico cómo usarlo sin complicaciones y quedas con respaldo técnico.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Contacto CTA Section -->
+    <section class="section" id="contacto" aria-labelledby="contacto-title">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-content">
+            <p class="eyebrow">Contacto directo</p>
+            <h2 id="contacto-title" class="section-title">¿Conversamos sobre tu proyecto?</h2>
+            <p class="cta-text">
+              Escríbeme por WhatsApp y cuéntame brevemente qué necesita tu pyme. Respondo directo desde Viña del Mar, Chile.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a
+              class="btn btn-primary"
+              href="https://wa.me/56961752102?text=Hola%20Osvaldo%2C%20quiero%20cotizar%20una%20soluci%C3%B3n%20para%20mi%20negocio."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              Escribir por WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-info">
+        <p class="footer-brand">Osvaldo Reyes · Ingeniero en Informática</p>
+        <p class="footer-meta">&copy; 2026 Osvaldo.dev · Viña del Mar, Chile</p>
+      </div>
+
+      <ul class="footer-links" aria-label="Redes profesionales">
+        <li>
+          <a
+            class="footer-link"
+            href="https://www.linkedin.com/in/osvaldo-reyes-wiegand-142835292/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+        </li>
+        <li>
+          <a
+            class="footer-link"
+            href="https://github.com/OsvaldoReyesWiegand"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
